@@ -4,6 +4,7 @@ This project is a browser-based numerical methods solver built with plain HTML, 
 
 <img width="1536" height="1024" alt="numerical project" src="https://github.com/user-attachments/assets/31b801a8-7b97-44f2-840e-073cf7acd0e8" />
 
+[live Demo](https://mohamad-omar-aboghalon.github.io/Numerical-Analysis-Solver/)
 
 ## Supported Methods
 
